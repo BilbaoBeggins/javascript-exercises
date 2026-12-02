@@ -4,7 +4,8 @@ function addNumbers() {
 
   let result;
 
-  result = "a" + "b"; // <------ EDIT THIS LINE
+  result = a + b; // <------ EDIT THIS LINE - Originally i included this value within ()
+
 
   return result;
 }
